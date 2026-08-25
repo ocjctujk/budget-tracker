@@ -1,0 +1,29 @@
+{
+  "transactions": [
+    {
+      "id": "2",
+      "name": "Salary",
+      "date": "2026-08-01",
+      "amount": 3500,
+      "type": "INCOME",
+      "category": "SALARY"
+    },
+    {
+      "id": "3",
+      "name": "Electricity Bill",
+      "date": "2026-08-15",
+      "amount": 85.75,
+      "type": "EXPENSE",
+      "category": "UTILITIES"
+    },
+    {
+      "id": "4",
+      "name": "Freelance Work",
+      "date": "2026-08-18",
+      "amount": 750,
+      "type": "INCOME",
+      "category": "FREELANCE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
